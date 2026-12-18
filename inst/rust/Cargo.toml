@@ -1,0 +1,23 @@
+[workspace]
+members = [".", "spatial"]
+
+[package]
+name = "spax-core"
+version = "0.1.0"
+edition = "2021"
+description = "Rust reimplementation of SpaXTalk core pipeline (neighbor list, InferCCC, InferGRN)"
+
+[dependencies]
+rayon = "1.10"
+
+[[bin]]
+name = "spax-ccc"
+path = "src/bin/spax_ccc.rs"
+
+[[bin]]
+name = "spax-grn"
+path = "src/bin/spax_grn.rs"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1

@@ -1,0 +1,14 @@
+name: spaxtalk-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base>=4.3
+  - r-matrix
+  - r-jsonlite
+  - r-seuratobject>=5
+  - r-remotes
+  - c-compiler
+  - cxx-compiler
+  - make
+  - rust>=1.78      # provides cargo for spax_build(); Cargo.lock format 4 needs cargo >= 1.78
+# No Python interpreter is required by this workflow.

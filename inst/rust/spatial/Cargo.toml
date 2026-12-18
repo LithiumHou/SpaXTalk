@@ -1,0 +1,16 @@
+[package]
+name = "spax-spatial"
+version = "0.1.0"
+edition = "2021"
+description = "Path summaries and cell-type-stratified interaction tests for SpaXTalk outputs"
+autobins = false
+
+[[bin]]
+name = "spax-paths"
+path = "src/bin/spax_paths.rs"
+[[bin]]
+name = "spax-interaction"
+path = "src/bin/spax_interaction.rs"
+
+[dependencies]
+rayon = "1.10"

@@ -1,10 +1,34 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# R session and package build artefacts
 .Rhistory
 .RData
-.Ruserdata
-.DS_Store
-.Rproj.user
-data-raw/private/
-check/
-inst/doc
-vignettes/*.html
-vignettes/*.R
+.Rproj.user/
+*.Rproj
+*.tar.gz
+*.Rcheck/
+src/*.o
+src/*.so
+src/*.dll
+
+# Rust build output (spax_build() caches binaries outside the package; this covers local cargo runs)
+inst/rust/target/
+target/
+**/*.rs.bk
+
+# Analysis outputs and local data: keep them outside the package directory
+results/
+outputs/
+data/downloads/
+*.f64
+*.mtx
+*.rds
+*.RDS
+*.log
+*.log.command

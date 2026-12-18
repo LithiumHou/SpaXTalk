@@ -1,3 +1,11 @@
+^docs$
+^tools$
+^environment\.yml$
+^\.github$
+^\.gitignore$
+^\.git$
 ^.*\.Rproj$
 ^\.Rproj\.user$
-^\.git$
+^inst/rust/target$
+^LICENSE\.md$
+^\.gitattributes$
