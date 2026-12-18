@@ -110,6 +110,7 @@ never overwritten. To continue in a later session, reload that file with
 
 | Document | Contents |
 |---|---|
+| [docs/demo.md](docs/demo.md) | Quick-start tutorial on a mouse embryo section (MOSTA E11.5), with figures |
 | [docs/getting_started.md](docs/getting_started.md) | Step-by-step guide: input format, each stage, outputs, plots |
 | [docs/API.md](docs/API.md) | Full reference: arguments, model definitions, output files |
 | [inst/examples/](inst/examples) | Ready-to-run scripts (single sample, cohort, plots, smoke test) |
